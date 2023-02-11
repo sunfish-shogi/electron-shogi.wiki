@@ -1,5 +1,7 @@
 # NOTICE
 
+Electron Shogi supports only Japanese and English.
+
 English is supported by v1.6.0-alpha.1 or later.
 
 # How to change your language settings
