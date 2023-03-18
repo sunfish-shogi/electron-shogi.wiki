@@ -1,21 +1,25 @@
 # USI エンジン / USI Engines
 
 * やねうら王
+  * [やねうら王7.6.1](https://github.com/mizar/YaneuraOu/releases/tag/v7.6.1%2B20220511b.master)
 * [たぬき](https://github.com/nodchip/tanuki-)
 * 水匠
+  * [やねうら王7.6.1 水匠5](https://github.com/mizar/YaneuraOu/releases/tag/v7.6.1%2B20220511b.master)
+  * [ShogiEvalBar](https://www.youtube.com/watch?v=32WBQUs4u-U)
+  * [SCWindow](https://www.youtube.com/watch?v=IeAWgFXvy8c)
+  * [SuishoBook_DR3](https://www.youtube.com/watch?v=E1vnc3Y0vPY)
 * [白ビール](https://github.com/Tama4649/Kristallweizen/)
-* elmo
+* [elmo](https://mk-takizawa.github.io/elmo/howtouse_elmo.html)
 * [dlshogi](https://github.com/TadaoYamaoka/DeepLearningShogi)
 * [AobaZero](https://github.com/kobanium/aobazero)
 * [Miacis](https://github.com/SakodaShintaro/Miacis)
-* [手抜き](https://github.com/hikaen2/tenuki-d)
 * [技巧](https://github.com/gikou-official/Gikou)
 * [うさぴょん2](http://usapyon.game.coocan.jp/usapyon2/)
 * Bonanza
-* Sunfish
-* GPSFish
-* GPS将棋
-* Ponanza
+  * [v6.0](https://forest.watch.impress.co.jp/library/software/bonanza/)
+* [Sunfish](https://github.com/sunfish-shogi/sunfish4)
+* [GPSFish](https://gps.tanaka.ecc.u-tokyo.ac.jp/gpsshogi/pukiwiki.php?GPSFish)
+* [GPS将棋](https://gps.tanaka.ecc.u-tokyo.ac.jp/gpsshogi/)
 * [Spear](http://www.cloud.teu.ac.jp/public/CSF/grimbergen/research/SPEAR/spearmain.html)
 
 # USI 詰将棋エンジン / USI Mate Engines
@@ -47,8 +51,7 @@
   - 将皇
     - [Android](https://play.google.com/store/apps/details?id=jp.ken1shogi)
     - [iOS](https://apps.apple.com/jp/app/%E5%B0%86%E6%A3%8B%E3%82%A2%E3%83%97%E3%83%AA-%E5%B0%86%E7%9A%87/id525195399)
-  - Miacis将棋
-  - 将棋連盟ライブ中継
+  - [Miacis将棋](https://play.google.com/store/apps/details?id=com.tokumini.miacisshogi)
 - Web
   - [棋神アナリティクス](https://kishin-analytics.heroz.jp/)
   - [ぴよ将棋w](https://www.studiok-i.net/ps/)
