@@ -10,6 +10,7 @@
   * [SuishoBook_DR3](https://www.youtube.com/watch?v=E1vnc3Y0vPY)
 * [Kristallweizen](https://github.com/Tama4649/Kristallweizen/)
 * [elmo](https://mk-takizawa.github.io/elmo/howtouse_elmo.html)
+* [Qhapaq](https://github.com/qhapaq-49/qhapaq-bin/releases)
 * [dlshogi](https://github.com/TadaoYamaoka/DeepLearningShogi)
 * [AobaZero](https://github.com/kobanium/aobazero)
 * [Miacis](https://github.com/SakodaShintaro/Miacis)
