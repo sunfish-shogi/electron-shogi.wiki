@@ -16,8 +16,7 @@
 * [Miacis](https://github.com/SakodaShintaro/Miacis)
 * [技巧](https://github.com/gikou-official/Gikou)
 * [うさぴょん2](http://usapyon.game.coocan.jp/usapyon2/)
-* Bonanza
-  * [v6.0](https://forest.watch.impress.co.jp/library/software/bonanza/)
+* [Bonanza6.0 USI](http://garnet-alice.net/shogiengine/bonanza_usi/)
 * [Sunfish](https://github.com/sunfish-shogi/sunfish4)
 * [GPSFish](https://gps.tanaka.ecc.u-tokyo.ac.jp/gpsshogi/pukiwiki.php?GPSFish)
 * [GPS将棋](https://gps.tanaka.ecc.u-tokyo.ac.jp/gpsshogi/)
@@ -43,6 +42,7 @@ ElectronShogi does not support mate-search so far.
 - PC (Others)
   - [CSA将棋](http://www2.ttcn.ne.jp/~tsuma/software.htm)
   - [K-Shogi](https://www.studiok-i.net/kshogi.html)
+  - [Bonanza](https://forest.watch.impress.co.jp/library/software/bonanza/)
   - 激指
     - [激指15](https://book.mynavi.jp/gekisashi15/)
     - [激指 定跡道場5](https://book.mynavi.jp/ec/products/detail/id=134127)
