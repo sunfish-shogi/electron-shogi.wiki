@@ -30,16 +30,19 @@ ElectronShogi does not support mate-search so far.
 * [脊尾詰](http://panashogi.web.fc2.com/seotsume.html)
 * [KomoringHeights](https://github.com/komori-n/KomoringHeights)
 
-# GUI 将棋アプリ / GUI Shogi Apps
+# USI GUI アプリ / USI GUI Apps
 
-- PC (USI)
-  - [将棋所](http://shogidokoro.starfree.jp/)
-  - [ShogiGUI](http://shogigui.siganus.com/)
-  - [WhaleWatcher](http://garnet-alice.net/programs/whalewatcher/)
-  - [将棋ブラウザQ](https://www.sbrowser-q.com/)
-  - [将棋丸](https://shogimaru.github.io/shogimaru/)
-  - [ShogiBoard](https://github.com/ak110/ShogiBoard)
-- PC (Others)
+- [Electron将棋](https://github.com/sunfish-shogi/electron-shogi)
+- [将棋所](http://shogidokoro.starfree.jp/)
+- [ShogiGUI](http://shogigui.siganus.com/)
+- [WhaleWatcher](http://garnet-alice.net/programs/whalewatcher/)
+- [将棋ブラウザQ](https://www.sbrowser-q.com/)
+- [将棋丸](https://shogimaru.github.io/shogimaru/)
+- [ShogiBoard](https://github.com/ak110/ShogiBoard)
+
+# その他の将棋AIアプリ / Other Shogi AI Apps
+
+- PC
   - [CSA将棋](http://www2.ttcn.ne.jp/~tsuma/software.htm)
   - [K-Shogi](https://www.studiok-i.net/kshogi.html)
   - [Bonanza](https://forest.watch.impress.co.jp/library/software/bonanza/)
