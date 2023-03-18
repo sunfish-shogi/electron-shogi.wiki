@@ -26,40 +26,40 @@
 # GUI 将棋アプリ / GUI Shogi Apps
 
 - PC (USI)
-  - 将棋所
-  - ShogiGUI
-  - WhaleWatcher
-  - 将棋ブラウザQ
+  - [将棋所](http://shogidokoro.starfree.jp/)
+  - [ShogiGUI](http://shogigui.siganus.com/)
+  - [WhaleWatcher](http://garnet-alice.net/programs/whalewatcher/)
+  - [将棋ブラウザQ](https://www.sbrowser-q.com/)
   - [将棋丸](https://shogimaru.github.io/shogimaru/)
   - [ShogiBoard](https://github.com/ak110/ShogiBoard)
 - PC (Others)
-  - 将棋エクスプローラー
   - [CSA将棋](http://www2.ttcn.ne.jp/~tsuma/software.htm)
-  - Kifu for Windows
-  - KifuBase
-  - K-Shogi
-  - 将皇
+  - [K-Shogi](https://www.studiok-i.net/kshogi.html)
   - 激指
-  - 将棋神やねうら王
-  - 東大将棋無双
-  - 東大将棋
-  - AI将棋
-  - 金沢将棋
-  - 銀星将棋
-  - きのあ将棋
+    - [激指15](https://book.mynavi.jp/gekisashi15/)
+    - [激指 定跡道場5](https://book.mynavi.jp/ec/products/detail/id=134127)
+  - [将棋神やねうら王](https://book.mynavi.jp/yaneura/)
+  - [きのあ将棋](https://www.vector.co.jp/soft/win95/game/se334718.html)
+  - [将皇](https://www14.big.or.jp/~ken1/application/sakuhin.html)
 - Smart Phone / Tablet
-  - ShogiDroid
-  - ぴよ将棋
+  - [ShogiDroid](http://shogidroid.siganus.com/)
+  - [ぴよ将棋](https://www.studiok-i.net/piyo_shogi/)
   - 将皇
+    - [Android](https://play.google.com/store/apps/details?id=jp.ken1shogi)
+    - [iOS](https://apps.apple.com/jp/app/%E5%B0%86%E6%A3%8B%E3%82%A2%E3%83%97%E3%83%AA-%E5%B0%86%E7%9A%87/id525195399)
   - Miacis将棋
   - 将棋連盟ライブ中継
-  - [将棋DB2](https://shogidb2.com/)
 - Web
-  - 棋神アナリティクス
+  - [棋神アナリティクス](https://kishin-analytics.heroz.jp/)
   - [ぴよ将棋w](https://www.studiok-i.net/ps/)
   - [きのあ将棋](https://syougi.qinoa.com/ja/)
   - [将皇](https://ken1shogi.sakura.ne.jp/shogiwebgl/)
   - [Shogi Playground](https://play.mogproject.com/)
   - [将棋丸](https://shogimaru.github.io/shogimaru/)
   - [KENTO](https://www.kento-shogi.com/)
-  - [将棋DB2](https://shogidb2.com/)
+  - [PlayShogi](https://playshogi.com/)
+  - [つぼ将棋](https://www.afsgames.com/shogi.htm)
+
+# CSAプロトコル対局サーバー / CSA-Protocol Game Server
+
+* [Floodgate](http://wdoor.c.u-tokyo.ac.jp/shogi/floodgate.html)
