@@ -24,6 +24,9 @@
 
 # USI 詰将棋エンジン / USI Mate Engines
 
+現在のところElectron将棋は詰探索をサポートしていません。
+ElectronShogi does not support mate-search so far.
+
 * [脊尾詰](http://panashogi.web.fc2.com/seotsume.html)
 * [KomoringHeights](https://github.com/komori-n/KomoringHeights)
 
