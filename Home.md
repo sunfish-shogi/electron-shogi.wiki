@@ -1,16 +1,12 @@
-
-# Electron 将棋について
-
-- [README](https://github.com/sunfish-shogi/electron-shogi/blob/main/README.md)
-- [GitHub Pages](https://sunfish-shogi.github.io/electron-shogi/)
-
 # 一般の方向けの情報
 
+- [Webサイト](https://sunfish-shogi.github.io/electron-shogi/)
 - [使い方](./使い方)
 - [リンク集](./Links)
 
 # 開発者向けの情報
 
+- [README](https://github.com/sunfish-shogi/electron-shogi/blob/main/README.md)
 - [技術スタック](./技術スタック)
 - [設計](./設計)
 - トラブルシューティング
