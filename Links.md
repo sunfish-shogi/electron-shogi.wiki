@@ -8,7 +8,7 @@
   * [ShogiEvalBar](https://www.youtube.com/watch?v=32WBQUs4u-U)
   * [SCWindow](https://www.youtube.com/watch?v=IeAWgFXvy8c)
   * [SuishoBook_DR3](https://www.youtube.com/watch?v=E1vnc3Y0vPY)
-* [白ビール](https://github.com/Tama4649/Kristallweizen/)
+* [Kristallweizen](https://github.com/Tama4649/Kristallweizen/)
 * [elmo](https://mk-takizawa.github.io/elmo/howtouse_elmo.html)
 * [dlshogi](https://github.com/TadaoYamaoka/DeepLearningShogi)
 * [AobaZero](https://github.com/kobanium/aobazero)
