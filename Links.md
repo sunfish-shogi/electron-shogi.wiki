@@ -73,3 +73,10 @@ ElectronShogi does not support mate-search so far.
 # CSAプロトコル対局サーバー / CSA-Protocol Game Server
 
 * [Floodgate](http://wdoor.c.u-tokyo.ac.jp/shogi/floodgate.html)
+
+# 画像素材
+
+- 将棋
+  - [SHOGI-EXTEND - 木目テクスチャ集](https://www.shogi-extend.com/gallery)
+- 背景画像
+  - [Unsplash](https://unsplash.com/ja)
