@@ -29,6 +29,8 @@ You can use mate-search feature with Electron Shogi v1.7.0-alpha.4 or later.
 
 * [脊尾詰](http://panashogi.web.fc2.com/seotsume.html)
 * [KomoringHeights](https://github.com/komori-n/KomoringHeights)
+* なのは詰め
+  - [なのは詰め最終版？公開！](http://vivio.blog.shinobi.jp/%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E5%B0%86%E6%A3%8B/%E3%81%AA%E3%81%AE%E3%81%AF%E8%A9%B0%E3%82%81%E6%9C%80%E7%B5%82%E7%89%88%EF%BC%9F%E5%85%AC%E9%96%8B%EF%BC%81)
 
 # USI GUI アプリ / USI GUI Apps
 
