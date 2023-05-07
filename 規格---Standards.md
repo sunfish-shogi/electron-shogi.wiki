@@ -9,6 +9,8 @@
   - http://shogidokoro.starfree.jp/usi.html
 - PSN
   - [将棋の棋譜フォーマットPSNとは何なのか？ | やねうら王公式サイト](https://yaneuraou.yaneu.com/2021/06/22/what-is-the-shogi-game-format-psn/)
+- やねうら王定跡 / YaneuraOu Book
+  - [将棋ソフト用の標準定跡ファイルフォーマットの提案 | やねうら王公式サイト](https://yaneuraou.yaneu.com/2016/02/05/standard-shogi-book-format/)
 - Natural
   - [棋譜の表記方法 | よくある質問 | 日本将棋連盟](https://www.shogi.or.jp/faq/kihuhyouki.html)
 
