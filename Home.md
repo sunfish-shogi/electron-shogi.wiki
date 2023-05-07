@@ -1,4 +1,4 @@
-# 一般の方向けの情報 / For General Users
+# 一般ユーザー向けの情報 / For General Users
 
 - [Webサイト / Web Site](https://sunfish-shogi.github.io/electron-shogi/)
 - [使い方 / Usage](./使い方)
