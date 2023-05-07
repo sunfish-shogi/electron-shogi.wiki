@@ -4,7 +4,7 @@
 - KI2
   - [Kifu for Windows の紹介](http://kakinoki.o.oo7.jp/KifuwInt.htm)
 - CSA
-　- [第6版](http://www2.computer-shogi.org/protocol/record_v22.html)
+  - [第6版](http://www2.computer-shogi.org/protocol/record_v22.html)
 - SFEN
   - http://shogidokoro.starfree.jp/usi.html
 - PSN
