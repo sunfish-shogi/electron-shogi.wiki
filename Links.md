@@ -8,6 +8,8 @@
   * [ShogiEvalBar](https://www.youtube.com/watch?v=32WBQUs4u-U)
   * [SCWindow](https://www.youtube.com/watch?v=IeAWgFXvy8c)
   * [SuishoBook_DR3](https://www.youtube.com/watch?v=E1vnc3Y0vPY)
+* BLOSSOM
+  * [v00.01](https://twitter.com/senninha_a/status/1654675205464399872)
 * [Kristallweizen](https://github.com/Tama4649/Kristallweizen/)
 * [elmo](https://mk-takizawa.github.io/elmo/howtouse_elmo.html)
 * [Qhapaq](https://github.com/qhapaq-49/qhapaq-bin/releases)
