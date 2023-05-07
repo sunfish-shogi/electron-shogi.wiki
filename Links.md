@@ -27,6 +27,7 @@
 # USI 詰将棋エンジン / USI Mate Engines
 
 詰探索はElectron将棋v1.7.0-alpha.4以降で利用できます。
+
 You can use mate-search feature with Electron Shogi v1.7.0-alpha.4 or later.
 
 * [脊尾詰](http://panashogi.web.fc2.com/seotsume.html)
@@ -81,7 +82,9 @@ You can use mate-search feature with Electron Shogi v1.7.0-alpha.4 or later.
 
 # 画像素材 / Image Assets
 
-カスタム画像機能は Electron将棋 v1.7.0 以降で利用できます。 You can use custom image feature on ElectronShogi v1.7.0 or later.
+カスタム画像機能は Electron将棋 v1.7.0 以降で利用できます。
+
+You can use custom image feature on ElectronShogi v1.7.0 or later.
 
 - 駒 / Pieces
   - マイボナ（本家 Web サイトは閉鎖）
