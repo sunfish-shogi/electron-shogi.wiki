@@ -112,3 +112,5 @@ You can use custom image feature on ElectronShogi v1.7.0 or later.
   - [SHOGI-EXTEND - 木目テクスチャ集](https://www.shogi-extend.com/gallery)
 - 背景画像 / Background
   - [Unsplash](https://unsplash.com/ja)
+  - [Pexels](https://www.pexels.com/)
+  - [Pixabay](https://pixabay.com/)
