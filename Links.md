@@ -2,7 +2,7 @@
 
 リンク先のソフトウェアやサービスのライセンスに留意して、提供者に迷惑がかからないように利用してください。
 
-Please follow license of each softwares or services, and be careful not to cause trouble for the provider.
+Please follow license of each softwares and services, and be careful not to cause trouble for the provider.
 
 # USI エンジン / USI Engines
 
