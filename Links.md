@@ -79,9 +79,17 @@ You can use mate-search feature with Electron Shogi v1.7.0-alpha.4 or later.
 * [Floodgate](http://wdoor.c.u-tokyo.ac.jp/shogi/floodgate.html) ( [shogi-server](http://shogi-server.osdn.jp/) )
 * [TEST56](http://www2.ttcn.ne.jp/~tsuma/down2012.htm)
 
-# 画像素材
+# 画像素材 / Image Assets
 
-- 将棋
+- 駒 / Pieces
+  - マイボナ（本家 Web サイトは閉鎖）
+    - https://www.dropbox.com/s/cnng2es7gigsh79/mybona_ryoko1.gif
+    - http://syuwaruman.wp.xdomain.jp/wp-content/uploads/2020/05/mybona_kinki1.png
+    - http://syuwaruman.wp.xdomain.jp/wp-content/uploads/2020/05/mybona_kinki2.png
+  - [keima03/AI-KOMA_for_ShogiGUI](https://github.com/keima03/AI-KOMA_for_ShogiGUI/)
+  - [Cherish](https://www.ac-illust.com/main/profile.php?id=23020014)
+  - [将棋ウォーズ 駒](https://commons.nicovideo.jp/material/nc294083)
+- 木目 / Wood Texture
   - [SHOGI-EXTEND - 木目テクスチャ集](https://www.shogi-extend.com/gallery)
-- 背景画像
+- 背景画像 / Background
   - [Unsplash](https://unsplash.com/ja)
