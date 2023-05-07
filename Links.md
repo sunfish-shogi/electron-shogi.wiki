@@ -1,3 +1,9 @@
+# 注意 / ATTENTION
+
+リンク先のソフトウェアやサービスのライセンスに留意して、提供者に迷惑がかからないように利用してください。
+
+Please follow license of each softwares or services, and be careful not to cause trouble for the provider.
+
 # USI エンジン / USI Engines
 
 * やねうら王
@@ -87,7 +93,7 @@ You can use mate-search feature with Electron Shogi v1.7.0-alpha.4 or later.
 You can use custom image feature on ElectronShogi v1.7.0 or later.
 
 - 駒 / Pieces
-  - マイボナ（本家 Web サイトは閉鎖）
+  - マイボナ（本家 Web サイトは閉鎖しています。以下は第三者がコピーをアップロードしたと思われる画像です。）
     - https://www.dropbox.com/s/cnng2es7gigsh79/mybona_ryoko1.gif
     - http://syuwaruman.wp.xdomain.jp/wp-content/uploads/2020/05/mybona_kinki1.png
     - http://syuwaruman.wp.xdomain.jp/wp-content/uploads/2020/05/mybona_kinki2.png
