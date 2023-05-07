@@ -74,7 +74,8 @@ You can use mate-search feature with Electron Shogi v1.7.0-alpha.4 or later.
 
 # CSAプロトコル対局サーバー / CSA-Protocol Game Server
 
-* [Floodgate](http://wdoor.c.u-tokyo.ac.jp/shogi/floodgate.html)
+* [Floodgate](http://wdoor.c.u-tokyo.ac.jp/shogi/floodgate.html) ( [shogi-server](http://shogi-server.osdn.jp/) )
+* [TEST56](http://www2.ttcn.ne.jp/~tsuma/down2012.htm)
 
 # 画像素材
 
