@@ -69,7 +69,6 @@ You can use mate-search feature with Electron Shogi v1.7.0-alpha.4 or later.
   - [将皇](https://www14.big.or.jp/~ken1/application/sakuhin.html)
   - マイボナ（サイト閉鎖）
     - [Internet Archive](https://web.archive.org/web/20190330074233/http://www.geocities.jp/shogi_depot/)
-  - [棋泉 for Win](https://www.vector.co.jp/soft/winnt/game/se504748.html)
 - Smart Phone / Tablet
   - [ShogiDroid](http://shogidroid.siganus.com/)
   - [ぴよ将棋](https://www.studiok-i.net/piyo_shogi/)
