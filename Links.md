@@ -50,19 +50,25 @@ You can use mate-search feature with Electron Shogi v1.7.0-alpha.4 or later.
 - [将棋ブラウザQ](https://www.sbrowser-q.com/)
 - [将棋丸](https://shogimaru.github.io/shogimaru/)
 - [ShogiBoard](https://github.com/ak110/ShogiBoard)
+- USI将棋（サイト閉鎖）
+  - [Internet Archive](https://web.archive.org/web/20190330074233/http://www.geocities.jp/shogi_depot/)
 
 # その他の将棋AIアプリ / Other Shogi AI Apps
 
 - PC
   - [CSA将棋](http://www2.ttcn.ne.jp/~tsuma/software.htm)
   - [K-Shogi](https://www.studiok-i.net/kshogi.html)
-  - [Bonanza](https://forest.watch.impress.co.jp/library/software/bonanza/)
+  - Bonanza
+    - [Bonanza v6.0: Vector](https://forest.watch.impress.co.jp/library/software/bonanza/)
+    - [Internet Archive](https://web.archive.org/web/20190330074317/http://www.geocities.jp/bonanza_shogi/)
   - 激指
     - [激指15](https://book.mynavi.jp/gekisashi15/)
     - [激指 定跡道場5](https://book.mynavi.jp/ec/products/detail/id=134127)
   - [将棋神やねうら王](https://book.mynavi.jp/yaneura/)
   - [きのあ将棋](https://www.vector.co.jp/soft/win95/game/se334718.html)
   - [将皇](https://www14.big.or.jp/~ken1/application/sakuhin.html)
+  - マイボナ（サイト閉鎖）
+    - [Internet Archive](https://web.archive.org/web/20190330074233/http://www.geocities.jp/shogi_depot/)
 - Smart Phone / Tablet
   - [ShogiDroid](http://shogidroid.siganus.com/)
   - [ぴよ将棋](https://www.studiok-i.net/piyo_shogi/)
@@ -93,7 +99,7 @@ You can use mate-search feature with Electron Shogi v1.7.0-alpha.4 or later.
 You can use custom image feature on ElectronShogi v1.7.0 or later.
 
 - 駒 / Pieces
-  - マイボナ（本家 Web サイトは閉鎖しています。以下は第三者がコピーをアップロードしたと思われる画像です。）
+  - マイボナ（本家サイトは閉鎖しています。以下は第三者がアップロードしたと思われる画像の URL です。）
     - https://www.dropbox.com/s/cnng2es7gigsh79/mybona_ryoko1.gif
     - http://syuwaruman.wp.xdomain.jp/wp-content/uploads/2020/05/mybona_kinki1.png
     - http://syuwaruman.wp.xdomain.jp/wp-content/uploads/2020/05/mybona_kinki2.png
