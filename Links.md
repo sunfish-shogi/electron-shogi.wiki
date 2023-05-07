@@ -20,6 +20,8 @@ Please follow license of each softwares and services, and be careful not to caus
 * [elmo](https://mk-takizawa.github.io/elmo/howtouse_elmo.html)
 * [Qhapaq](https://github.com/qhapaq-49/qhapaq-bin/releases)
 * [dlshogi](https://github.com/TadaoYamaoka/DeepLearningShogi)
+* Lightweight
+  * [Lightweightのモデル公開（WCSC33ver）](https://rheinmetall.hatenablog.com/entry/2023/05/06/120000)
 * [AobaZero](https://github.com/kobanium/aobazero)
 * [Miacis](https://github.com/SakodaShintaro/Miacis)
 * [技巧](https://github.com/gikou-official/Gikou)
