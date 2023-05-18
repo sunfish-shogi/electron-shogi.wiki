@@ -9,6 +9,7 @@ Please follow license of each softwares and services, and be careful not to caus
 * やねうら王
   * [やねうら王7.6.1](https://github.com/mizar/YaneuraOu/releases/tag/v7.6.1%2B20220511b.master)
 * [たぬき](https://github.com/nodchip/tanuki-)
+  * [Háo](https://github.com/nodchip/tanuki-/releases/tag/tanuki-.halfkp_256x2-32-32.2023-05-08) (2023/05/08)
 * 水匠
   * [やねうら王7.6.1 水匠5](https://github.com/mizar/YaneuraOu/releases/tag/v7.6.1%2B20220511b.master)
   * [ShogiEvalBar](https://www.youtube.com/watch?v=32WBQUs4u-U)
