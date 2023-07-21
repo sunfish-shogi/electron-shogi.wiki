@@ -104,14 +104,12 @@ You can use custom image feature on ElectronShogi v1.7.0 or later.
 - 駒 / Pieces
   - [Cherish](https://www.ac-illust.com/main/profile.php?id=23020014)
   - [keima03/AI-KOMA_for_ShogiGUI](https://github.com/keima03/AI-KOMA_for_ShogiGUI/) （盤の木目画像もあります。）
-  - [将棋ウォーズ 駒](https://commons.nicovideo.jp/material/nc294083) （将棋ウォーズの公式なものではありません。ライセンス的に問題ないのか不明です。）
-  - マイボナ（本家サイトは閉鎖しています。以下は第三者がアップロードしたと思われる画像の URL です。マイボナのライセンスは不明です。）
-    - https://www.dropbox.com/s/cnng2es7gigsh79/mybona_ryoko1.gif
-    - http://syuwaruman.wp.xdomain.jp/wp-content/uploads/2020/05/mybona_kinki1.png
-    - http://syuwaruman.wp.xdomain.jp/wp-content/uploads/2020/05/mybona_kinki2.png
 - 木目 / Wood Texture
   - [SHOGI-EXTEND - 木目テクスチャ集](https://www.shogi-extend.com/gallery)
 - 背景画像 / Background
   - [Unsplash](https://unsplash.com/ja)
   - [Pexels](https://www.pexels.com/)
   - [Pixabay](https://pixabay.com/)
+
+駒画像は上記のものと同じ並び（縦4段・横8列）の一枚画であれば利用可能です。
+ただし、作者以外が著作権を無視してアップロードしたり、ライセンスの表示を怠っていると思われる画像も出回っているので、作者や利用条件を確認して使用することをおすすめします。
