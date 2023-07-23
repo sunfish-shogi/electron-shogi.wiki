@@ -1,7 +1,6 @@
-# NOTICE
+1. Open "App Settings" ( "アプリ設定" )
+2. Select your language
+3. Save ( "保存して閉じる" )
+4. Close the window and restart the app
 
-Electron Shogi supports only Japanese, English and Chinese.
-
-# How to change your language settings
-
-![change_language](https://user-images.githubusercontent.com/6257462/218248000-91c1a608-6742-4d74-90d4-50290bc4cd1a.png)
+![how_to_change_language](https://github.com/sunfish-shogi/electron-shogi/assets/6257462/2b4bff9a-76aa-4df0-8caa-954cafbfbac9)
