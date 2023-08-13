@@ -18,6 +18,27 @@ CSA プロトコルを利用する主な選択肢は次のとおりです。
 
 # shogi-server
 
+Floodgate や電竜戦をはじめ、ほとんどの将棋 AI 関係者が利用しているサーバー実装です。
+
+http://shogi-server.osdn.jp/
+
+上記のページに従って Git リポジトリからソースを落として ruby で動かせば起動できます。
+
+例えば `./shogi-server test 4081` というコマンドで起動すれば、`test-30-5F,FooBarBaz` といったパスワードでログインして対局を行えます。
+パスワードの規則については Floodgate で説明が書かれていますが、 `test-30-5F,` で始まる場合には持ち時間 30 秒 / 5 秒加算を意味します。
+カンマより後は任意の値を書くことができ、この値とログイン ID によって同一ユーザーかどうかを判別します。
+
+shogi-server には CSA プロトコルには無い[拡張モード](https://shogi-server.osdn.jp/protocol.html#extended-commands)が存在しますが、 Electron 将棋は未対応です。
+ただし、 [評価値と読み筋を送る拡張](http://shogi-server.osdn.jp/protocol.html#record-pv) には対応しています。
+
+対局した棋譜や結果はファイルとして保存されます。
+またレーティングを計算するスクリプトが付属しています。
+
+https://shogi-server.osdn.jp/rating.html
+
+例えば `./mk_game_results . | ./mk_rate | ./mk_html > rate.html` を実行すれば HTML でレーティング表を作成することができます。
+（rb-gsl, rubygems, rgl あたりがインストールされている必要がありそうなので、エラーが出る場合は適宜インストールします。）
+
 # Floodgate
 
 http://wdoor.c.u-tokyo.ac.jp/shogi/floodgate.html
