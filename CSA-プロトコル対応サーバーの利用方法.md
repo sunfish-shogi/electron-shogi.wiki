@@ -28,9 +28,6 @@ http://shogi-server.osdn.jp/
 パスワードの規則については Floodgate で説明が書かれていますが、 `test-30-5F,` で始まる場合には持ち時間 30 秒 / 5 秒加算を意味します。
 カンマより後は任意の値を書くことができ、この値とログイン ID によって同一ユーザーかどうかを判別します。
 
-shogi-server には CSA プロトコルには無い[拡張モード](https://shogi-server.osdn.jp/protocol.html#extended-commands)が存在しますが、 Electron 将棋は未対応です。
-ただし、 [評価値と読み筋を送る拡張](http://shogi-server.osdn.jp/protocol.html#record-pv) には対応しています。
-
 対局した棋譜や結果はファイルとして保存されます。
 またレーティングを計算するスクリプトが付属しています。
 
@@ -38,6 +35,14 @@ https://shogi-server.osdn.jp/rating.html
 
 例えば `./mk_game_results . | ./mk_rate | ./mk_html > rate.html` を実行すれば HTML でレーティング表を作成することができます。
 （rb-gsl, rubygems, rgl あたりがインストールされている必要がありそうなので、エラーが出る場合は適宜インストールします。）
+
+shogi-server では CSA プロトコルには無い [評価値と読み筋を送る拡張](http://shogi-server.osdn.jp/protocol.html#record-pv) があります。
+（WCSC でも評価値や読み筋を送ることができるようになったので、今後 CSA プロトコルへ公式に取り込まれる可能性があります。）
+
+shogi-server には更に [拡張モード](https://shogi-server.osdn.jp/protocol.html#extended-commands)が存在しますが、 Electron 将棋は未対応です。
+ただし、拡張モードは対局者だけでなくサーバー管理者として利用することも可能です。
+特に `%%SETBUOY` コマンドを使うと開始局面を変更することができます。
+（参考: [第4回電竜戦TSEC指定局面戦の結果(2023/06/30) | select766’s diary](https://select766.hatenablog.com/entry/2023/07/02/113253) ）
 
 # Floodgate
 
