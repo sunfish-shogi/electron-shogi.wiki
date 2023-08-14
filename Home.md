@@ -2,6 +2,7 @@
 
 - [Webサイト / Web Site](https://sunfish-shogi.github.io/electron-shogi/)
 - [使い方 / Usage](./使い方)
+- [ファイル形式の種類 / File Formats](./ファイル形式の種類)
 - [リンク集 / Links](./Links)
 
 # 開発者向けの情報 / For Developers
