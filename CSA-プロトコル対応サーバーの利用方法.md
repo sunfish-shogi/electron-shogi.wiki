@@ -42,8 +42,12 @@ shogi-server では CSA プロトコルには無い [評価値と読み筋を送
 shogi-server には更に [拡張モード](https://shogi-server.osdn.jp/protocol.html#extended-commands)が存在しますが、 Electron 将棋は未対応です。
 ただし、拡張モードは対局者だけでなくサーバー管理者として利用することも可能です。
 特に `%%SETBUOY` コマンドを使うと開始局面を変更することができます。
-（参考: [第4回電竜戦TSEC指定局面戦の結果(2023/06/30) | select766’s diary](https://select766.hatenablog.com/entry/2023/07/02/113253) ）
 しかし、（2023 年 8 月現在） shogi-server の buoy には消費時間の計算に問題があり、フィッシャールールを使用した場合に指定局面までの Increment が加味されず、クライアントが認識している時間より早く時間切れになってしまいます。電竜戦のサーバーはこの問題を修正しているようですが、修正版のソースコードは今のところ公開されていません。
+buoy を設定するには例えば telnet で接続した上で、以下のコマンドを使用します。
+
+- ログイン `LOGIN master pass1 x1`
+- 設定 `%%SETBUOY buoy_test-10-2F +5756FU-3334FU+2858HI`
+- 解除 `%%DELETEBUOY buoy_test-10-2F`
 
 # Floodgate
 
