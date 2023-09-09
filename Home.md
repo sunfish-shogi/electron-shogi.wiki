@@ -12,6 +12,7 @@
 - [技術スタック / Technology Stack](./技術スタック)
 - [設計 / Architecture](./設計)
 - [規格 / Standards](./規格)
+- [CSAプロトコル対応サーバーの利用方法](./CSA-プロトコル対応サーバーの利用方法)
 - トラブルシューティング / Trouble Shooting
   - [ログの設定手順 / Setup Logs](https://github.com/sunfish-shogi/electron-shogi/wiki/%E4%BD%BF%E3%81%84%E6%96%B9#%E3%83%AD%E3%82%B0%E5%87%BA%E5%8A%9B)
   - [シェルスクリプトやインタプリタ型言語でエンジンを実行したい方へ / Setup Engins with Shell Script or Interpreter](./シェルスクリプトやインタプリタ型言語でエンジンを実行したい方へ)
