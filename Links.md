@@ -89,6 +89,7 @@ You can use mate-search feature with Electron Shogi v1.7.0-alpha.4 or later.
   - [将棋丸](https://shogimaru.github.io/shogimaru/)
   - [KENTO](https://www.kento-shogi.com/)
   - [PlayShogi](https://playshogi.com/)
+  - [詰将棋メイト](https://shogimate.web.app/)
   - [つぼ将棋](https://www.afsgames.com/shogi.htm)
 
 # CSAプロトコル対局サーバー / CSA-Protocol Game Server
