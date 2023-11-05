@@ -109,6 +109,8 @@ You can use custom image feature on ElectronShogi v1.7.0 or later.
 - 木目 / Wood Texture
   - [SHOGI-EXTEND - 木目テクスチャ集](https://www.shogi-extend.com/gallery)
 - 背景画像 / Background
+  - [フリーテクスチャ素材館](https://free-texture.net/)
+    - [畳のテクスチャ素材01（PHOTO）](https://free-texture.net/seamless-pattern/tatami01.html)
   - [Unsplash](https://unsplash.com/ja)
   - [Pexels](https://www.pexels.com/)
   - [Pixabay](https://pixabay.com/)
