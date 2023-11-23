@@ -22,6 +22,8 @@ Floodgate や電竜戦をはじめ、ほとんどの将棋 AI 関係者が利用
 
 http://shogi-server.osdn.jp/
 
+※2023年現在、[OSDNにアクセスできない状態](https://forest.watch.impress.co.jp/docs/news/1520393.html)が続いています。替わりに dlshogi の開発者のリポジトリ https://github.com/TadaoYamaoka/shogi-server を参照してください。
+
 上記のページに従って Git リポジトリからソースを落として ruby で動かせば起動できます。
 
 例えば `./shogi-server test 4081` というコマンドで起動すれば、`test-30-5F,FooBarBaz` といったパスワードでログインして対局を行えます。
