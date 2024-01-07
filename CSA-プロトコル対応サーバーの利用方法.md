@@ -11,7 +11,7 @@ CSA プロトコルを利用する主な選択肢は次のとおりです。
 - Floodgate を利用する。
 - TEST56 を自分で動かす。
 
-2024 年現在、Floodgate や世界コンピューター将棋選手権、電竜戦のいずれも shogi-server かもしくはその派生バージョンが使われています。
+2024 年現在、Floodgate や世界コンピューター将棋選手権 (WCSC)、電竜戦のいずれも shogi-server かもしくはその派生バージョンが使われています。
 
 # shogi-server
 
@@ -39,13 +39,16 @@ https://shogi-server.osdn.jp/rating.html
 例えば `./mk_game_results . | ./mk_rate | ./mk_html > rate.html` を実行すれば HTML でレーティング表を作成することができます。
 （rb-gsl, rubygems, rgl あたりがインストールされている必要がありそうなので、エラーが出る場合は適宜インストールします。）
 
-shogi-server では CSA プロトコルには無い [評価値と読み筋を送る拡張](http://shogi-server.osdn.jp/protocol.html#record-pv) があります。
-（WCSC でも評価値や読み筋を送ることができるようになったので、今後 CSA プロトコルへ公式に取り込まれる可能性があります。）
+shogi-server には [評価値と読み筋を送る拡張](http://shogi-server.osdn.jp/protocol.html#record-pv) が実装されいます。
+これは CSA プロトコルには規定されていない独自拡張ですが、コンピューター将棋関係者の間では広く認知されており WCSC でも利用できるようになりました。
+今後 CSA プロトコルに取り込まれるかもしれません。
 
-shogi-server には更に [拡張モード](https://shogi-server.osdn.jp/protocol.html#extended-commands)が存在しますが、 Electron 将棋は未対応です。
-ただし、拡張モードは対局者だけでなくサーバー管理者として利用することも可能です。
+shogi-server には更に [拡張モード](https://shogi-server.osdn.jp/protocol.html#extended-commands)が存在します。
+Electron 将棋は拡張モードによるログインに未対応ですが、 v1.13.0 以降ではプロンプト画面を使ってマニュアル操作で拡張コマンドを打ち込むことが可能です。
+
+拡張モードは対局者だけでなくサーバー管理者として利用することも可能です。
 特に `%%SETBUOY` コマンドを使うと開始局面を変更することができます。
-しかし、（2023 年 8 月現在） shogi-server の buoy には消費時間の計算に問題があり、フィッシャールールを使用した場合に指定局面までの Increment が加味されず、クライアントが認識している時間より早く時間切れになってしまいます。電竜戦のサーバーはこの問題を修正しているようですが、修正版のソースコードは今のところ公開されていません。
+しかし、（2023 年 8 月現在） shogi-server の buoy には消費時間の計算に問題があり、フィッシャールールを使用した場合に指定局面までの Increment が加味されず、クライアントが認識している時間より早く時間切れになってしまいます。
 buoy を設定するには例えば telnet で接続した上で、以下のコマンドを使用します。
 
 - ログイン `LOGIN master pass1 x1`
