@@ -11,10 +11,7 @@ CSA プロトコルを利用する主な選択肢は次のとおりです。
 - Floodgate を利用する。
 - TEST56 を自分で動かす。
 
-この他に電竜戦のテストサーバーもあると思われますが、 shogi-server をベースにしているので基本的には shogi-server で動作確認ができていれば良いと思われます。
-
-また、 WCSC（世界コンピューター将棋選手権）で使用されるサーバーの旧バージョンは非公開で、大会参加者だけがテスト対局に参加できました。
-しかし、 2023 年大会から shogi-server ベースのものに変わりました。そのため、 WCSC についても shogi-server で動作確認ができれいれば良いと思われます。
+2024 年現在、Floodgate や世界コンピューター将棋選手権、電竜戦のいずれも shogi-server かもしくはその派生バージョンが使われています。
 
 # shogi-server
 
@@ -28,7 +25,7 @@ dlshogi の開発者である山岡さんのバージョンが GitHub にある�
 
 https://github.com/TadaoYamaoka/shogi-server (Git: `git://git.osdn.net/gitroot/shogi-server/shogi-server.git`)
 
-上記のページに従って Git リポジトリからソースを落として ruby で動かせば起動できます。
+。
 
 例えば `./shogi-server test 4081` というコマンドで起動すれば、`test-30-5F,FooBarBaz` といったパスワードでログインして対局を行えます。
 パスワードの規則については Floodgate で説明が書かれていますが、 `test-30-5F,` で始まる場合には持ち時間 30 秒 / 5 秒加算を意味します。
