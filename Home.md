@@ -12,6 +12,7 @@
 - [README](https://github.com/sunfish-shogi/electron-shogi/blob/main/README.md)
 - [技術スタック / Technology Stack](./技術スタック)
 - [設計 / Architecture](./設計)
+- [開発者向け機能の使い方 / Usage for engineer](./開発者向け機能の使い方)
 - [規格 / Standards](./規格)
 - [CSAプロトコル対応サーバーの利用方法](./CSA-プロトコル対応サーバーの利用方法)
 - トラブルシューティング / Trouble Shooting
