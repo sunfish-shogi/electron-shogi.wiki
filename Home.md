@@ -10,6 +10,7 @@
 # 開発者向けの情報 / For Developers
 
 - [README](https://github.com/sunfish-shogi/electron-shogi/blob/main/README.md)
+- [プロジェクトへの関わり方について](./プロジェクトへの関わり方について)
 - [技術スタック / Technology Stack](./技術スタック)
 - [設計 / Architecture](./設計)
 - [開発者向け機能の使い方 / Usage for engineer](./開発者向け機能の使い方)
