@@ -9,7 +9,7 @@ Please follow license of each softwares and services, and be careful not to caus
 * やねうら王
   * [やねうら王7.6.3](https://github.com/mizar/YaneuraOu/releases/tag/v7.6.3)
 * [たぬき](https://github.com/nodchip/tanuki-)
-  * [お前、 CSA 会員にならねーか？](https://lessertanuki.booth.pm/items/5713519) (2024-05-05 - 有料 9,800JPY)
+  * [お前、 CSA 会員にならねーか？ (tanuki- 第 34 回世界コンピュータ将棋選手権バージョン)](https://lessertanuki.booth.pm/items/5713519) (2024-05-05 - 有料 9,800JPY)
   * [Lí-VENGE (tanuki- 第2回マイナビニュース杯電竜戦ハードウェア統一戦 決勝トーナメントバージョン)](https://lessertanuki.booth.pm/items/5522442) (2024/02/24 - 有料 9,800JPY)
   * [Lí-VENGE (tanuki- 第 4 回世界将棋 AI 電竜戦本戦バージョン)](https://github.com/nodchip/tanuki-/releases/tag/tanuki-dr4) (2023/12/03)
   * [Háo](https://github.com/nodchip/tanuki-/releases/tag/tanuki-.halfkp_256x2-32-32.2023-05-08) (2023/05/08)
