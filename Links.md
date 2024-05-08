@@ -7,6 +7,7 @@ Please follow license of each softwares and services, and be careful not to caus
 # USI エンジン / USI Engines
 
 * やねうら王
+  * [やねうら王プロジェクトを支援する](https://yaneuraou.yaneu.com/support-the-project/)
   * [やねうら王7.6.3](https://github.com/mizar/YaneuraOu/releases/tag/v7.6.3)
 * [たぬき](https://github.com/nodchip/tanuki-)
   * [お前、 CSA 会員にならねーか？ (tanuki- 第 34 回世界コンピュータ将棋選手権バージョン)](https://lessertanuki.booth.pm/items/5713519) (2024-05-05 - 有料 9,800JPY)
