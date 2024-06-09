@@ -8,7 +8,7 @@ Please follow license of each softwares and services, and be careful not to caus
 
 * やねうら王
   * [やねうら王プロジェクトを支援する](https://yaneuraou.yaneu.com/support-the-project/)
-　　　　* [やねうら王/ふかうら王(V8.30 GitHub版)のダウンロード](https://github.com/yaneurao/YaneuraOu/releases/tag/v8.30git)
+  * [やねうら王/ふかうら王(V8.30 GitHub版)のダウンロード](https://github.com/yaneurao/YaneuraOu/releases/tag/v8.30git)
 * [たぬき](https://github.com/nodchip/tanuki-)
   * [お前、 CSA 会員にならねーか？ (tanuki- 第 34 回世界コンピュータ将棋選手権バージョン)](https://lessertanuki.booth.pm/items/5713519) (2024-05-05 - 有料 9,800JPY)
   * [Lí-VENGE (tanuki- 第2回マイナビニュース杯電竜戦ハードウェア統一戦 決勝トーナメントバージョン)](https://lessertanuki.booth.pm/items/5522442) (2024/02/24 - 有料 9,800JPY)
