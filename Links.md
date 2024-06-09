@@ -56,7 +56,7 @@ You can use mate-search feature with Electron Shogi v1.7.0-alpha.4 or later.
 - [将棋所](http://shogidokoro.starfree.jp/)
 - [ShogiGUI](http://shogigui.siganus.com/)
 - [WhaleWatcher](http://garnet-alice.net/programs/whalewatcher/)
-- [将棋ブラウザQ](https://www.sbrowser-q.com/)
+- [将棋ブラウザQ](https://www.sbrowser-q.com/) (閉鎖？)
 - [将棋丸](https://shogimaru.github.io/shogimaru/)
 - [ShogiBoard](https://github.com/ak110/ShogiBoard)
 - USI将棋（サイト閉鎖）
