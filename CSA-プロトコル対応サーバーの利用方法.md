@@ -1,6 +1,6 @@
 # はじめに
 
-Electron 将棋は [CSA 通信プロトコル](http://www2.computer-shogi.org/protocol/) （以下「CSA プロトコル」と表記）のクライアントとして機能しますが、実際に通信対局を行うにはプロトコルに対応したサーバーが必要です。
+ShogiHome は [CSA 通信プロトコル](http://www2.computer-shogi.org/protocol/) （以下「CSA プロトコル」と表記）のクライアントとして機能しますが、実際に通信対局を行うにはプロトコルに対応したサーバーが必要です。
 この資料では実際に CSA プロトコルを利用して対局を行うためのサーバー環境の準備方法をまとめます。
 
 # 利用可能なサーバー環境
@@ -42,7 +42,6 @@ shogi-server には [評価値と読み筋を送る拡張](http://shogi-server.o
 今後 CSA プロトコルに取り込まれるかもしれません。
 
 shogi-server には更に [拡張モード](https://shogi-server.osdn.jp/protocol.html#extended-commands)が存在します。
-Electron 将棋は拡張モードによるログインに未対応ですが、 v1.13.0 以降ではプロンプト画面を使ってマニュアル操作で拡張コマンドを打ち込むことが可能です。
 
 拡張モードは対局者だけでなくサーバー管理者として利用することも可能です。
 特に `%%SETBUOY` コマンドを使うと開始局面を変更することができます。
@@ -59,7 +58,7 @@ buoy を設定するには例えば telnet で接続した上で、以下の要�
 ログイン ID `master` やパスワード `pass1` は使用可能なワードなら何でも良いようですが、一度作った設定は同じユーザーでログインしないと削除できないようです。
 また、拡張モードを指定する `x1` を付けなくても動くようです。
 
-上記の例では telnet を使用していますが、 Electron 将棋の v1.13.0 以降で導入を予定している[管理モードログイン](https://github.com/sunfish-shogi/electron-shogi/pull/723)でも任意のコマンドを実行できる想定です。
+上記の例では telnet を使用していますが、 ShogiHome の[管理モードログイン](https://github.com/sunfish-shogi/electron-shogi/pull/723)でも任意のコマンドを実行できます。
 
 # Floodgate
 
