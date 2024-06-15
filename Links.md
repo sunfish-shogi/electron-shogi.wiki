@@ -39,10 +39,6 @@ Please follow license of each softwares and services, and be careful not to caus
 
 # USI 詰将棋エンジン / USI Mate Engines
 
-詰探索はElectron将棋v1.7.0-alpha.4以降で利用できます。
-
-You can use mate-search feature with Electron Shogi v1.7.0-alpha.4 or later.
-
 * [脊尾詰](http://panashogi.web.fc2.com/seotsume.html)
 * [KomoringHeights](https://github.com/komori-n/KomoringHeights)
 * [shtsume(shell tsumeshogi solver)](https://github.com/hkijin/shtsume)
@@ -52,7 +48,7 @@ You can use mate-search feature with Electron Shogi v1.7.0-alpha.4 or later.
 
 # USI 対応 GUI / GUI Apps for USI
 
-- [Electron将棋](https://github.com/sunfish-shogi/electron-shogi)
+- [ShogiHome](https://github.com/sunfish-shogi/electron-shogi)
 - [将棋所](http://shogidokoro.starfree.jp/)
 - [ShogiGUI](http://shogigui.siganus.com/)
 - [WhaleWatcher](http://garnet-alice.net/programs/whalewatcher/)
