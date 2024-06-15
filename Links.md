@@ -100,10 +100,6 @@ Please follow license of each softwares and services, and be careful not to caus
 
 # 画像素材 / Image Assets
 
-カスタム画像機能は Electron将棋 v1.7.0 以降で利用できます。
-
-You can use custom image feature on ElectronShogi v1.7.0 or later.
-
 - 駒 / Pieces
   - [Cherish](https://www.ac-illust.com/main/profile.php?id=23020014)
   - [keima03/AI-KOMA_for_ShogiGUI](https://github.com/keima03/AI-KOMA_for_ShogiGUI/) （盤の木目画像もあります。）
