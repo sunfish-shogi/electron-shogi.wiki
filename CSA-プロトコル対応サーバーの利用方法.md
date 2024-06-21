@@ -19,10 +19,6 @@ Floodgate や電竜戦をはじめ、ほとんどの将棋 AI 関係者が利用
 
 https://github.com/shogi-server/shogi-server
 
-dlshogi の開発者である山岡さんのバージョンが GitHub にあるので、今後こちらのリポジトリで開発が進んでいく可能性があります。
-
-https://github.com/TadaoYamaoka/shogi-server (Git: `git://git.osdn.net/gitroot/shogi-server/shogi-server.git`)
-
 例えば `./shogi-server test 4081` というコマンドで起動すれば、`test-30-5F,FooBarBaz` といったパスワードでログインして対局を行えます。
 パスワードの規則については Floodgate で説明が書かれていますが、 `test-30-5F,` で始まる場合には持ち時間 30 秒 / 5 秒加算を意味します。
 カンマより後は任意の値を書くことができ、この値とログイン ID によって同一ユーザーかどうかを判別します。
