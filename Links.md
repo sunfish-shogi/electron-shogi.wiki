@@ -95,7 +95,7 @@ Please follow license of each softwares and services, and be careful not to caus
 
 # CSAプロトコル対局サーバー / CSA-Protocol Game Server
 
-* [Floodgate](http://wdoor.c.u-tokyo.ac.jp/shogi/floodgate.html) ( [shogi-server](http://shogi-server.osdn.jp/) )
+* [Floodgate](http://wdoor.c.u-tokyo.ac.jp/shogi/floodgate.html) ( [shogi-server](https://github.com/shogi-server/shogi-server) )
 * [TEST56](http://www2.ttcn.ne.jp/~tsuma/down2012.htm)
 
 # 画像素材 / Image Assets
