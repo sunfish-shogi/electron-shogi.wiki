@@ -17,9 +17,7 @@ CSA プロトコルを利用する主な選択肢は次のとおりです。
 
 Floodgate や電竜戦をはじめ、ほとんどの将棋 AI 関係者が利用しているサーバー実装です。
 
-http://shogi-server.osdn.jp/ (Git: `git://git.osdn.net/gitroot/shogi-server/shogi-server.git`)
-
-※2024年現在、[OSDNにアクセスしづらい状態](https://forest.watch.impress.co.jp/docs/news/1520393.html)が続いており、上記のページを閲覧できない可能性が高くなっています。今のところ Git は問題なく利用できるようですが、今後利用できなくなる可能性があります。
+https://github.com/shogi-server/shogi-server
 
 dlshogi の開発者である山岡さんのバージョンが GitHub にあるので、今後こちらのリポジトリで開発が進んでいく可能性があります。
 
