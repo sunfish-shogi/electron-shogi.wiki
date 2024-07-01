@@ -35,7 +35,9 @@ shogi-server には [評価値と読み筋を送る拡張](http://shogi-server.o
 これは CSA プロトコルには規定されていない独自拡張ですが、コンピューター将棋関係者の間では広く認知されており WCSC でも利用できるようになりました。
 今後 CSA プロトコルに取り込まれるかもしれません。
 
-shogi-server には更に [拡張モード](https://shogi-server.osdn.jp/protocol.html#extended-commands)が存在します。
+## 拡張モードと Buoy
+
+shogi-server には [拡張モード](https://shogi-server.osdn.jp/protocol.html#extended-commands)が存在します。
 
 拡張モードは対局者だけでなくサーバー管理者として利用することも可能です。
 特に `%%SETBUOY` コマンドを使うと開始局面を変更することができます。
@@ -53,6 +55,14 @@ buoy を設定するには例えば telnet で接続した上で、以下の要�
 また、拡張モードを指定する `x1` を付けなくても動くようです。
 
 上記の例では telnet を使用していますが、 ShogiHome の[管理モードログイン](https://github.com/sunfish-shogi/electron-shogi/pull/723)でも任意のコマンドを実行できます。
+
+## 特殊なゲーム名
+
+shogi-server において `floodgate-` で始まるゲーム名は特別な扱いになっており、この名前を使うと自動でマッチメイクが行われません。
+具体的な実装箇所は [/shogi_server/league/floodgate.rb#L15](https://github.com/shogi-server/shogi-server/blob/b4af8394df436d7b273c27d245465efe3f1e51ed/shogi_server/league/floodgate.rb#L15) なので、この行を `return false` に書き換えれば回避可能です。
+おそらくは Floodgate で決まった時刻に一斉に対局を始めるためだと思われます。
+
+なお、将棋所で連続対局をするには Floodgate モードログインを使う必要がありますが、その場合に任意のゲーム名を設定できず、強制的に `floodgate-300-10F`になります。
 
 # Floodgate
 
