@@ -33,6 +33,7 @@ Please follow license of each softwares and services, and be careful not to caus
 * [AobaZero](https://github.com/kobanium/aobazero)
 * [Miacis](https://github.com/SakodaShintaro/Miacis)
 * [技巧](https://github.com/gikou-official/Gikou)
+* [Z Shogi](https://github.com/usumerican/zshogi)
 * [うさぴょん2](http://usapyon.game.coocan.jp/usapyon2/)
 * [Bonanza6.0 USI](http://garnet-alice.net/shogiengine/bonanza_usi/)
 * [Sunfish](https://github.com/sunfish-shogi/sunfish4)
