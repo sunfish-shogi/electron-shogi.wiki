@@ -95,6 +95,7 @@ Please follow license of each softwares and services, and be careful not to caus
   - [KENTO](https://www.kento-shogi.com/)
   - [PlayShogi](https://playshogi.com/)
   - [詰将棋メイト](https://shogimate.web.app/)
+  - [lishogi](https://lishogi.org/)
   - [CPU対戦 - SHOGI-EXTEND](https://www.shogi-extend.com/cpu-battle)
   - [つぼ将棋](https://www.afsgames.com/shogi.htm)
 
