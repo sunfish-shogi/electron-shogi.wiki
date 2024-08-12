@@ -10,7 +10,7 @@ Please follow license of each softwares and services, and be careful not to caus
   * [やねうら王プロジェクトを支援する](https://yaneuraou.yaneu.com/support-the-project/)
   * [やねうら王/ふかうら王(V8.30 GitHub版)のダウンロード](https://github.com/yaneurao/YaneuraOu/releases/tag/v8.30git)
 * [tanuki-](https://github.com/nodchip/tanuki-)
-  * [CHECKMATES IN TAN TAN たぬき (第 5 回世界将棋 AI 電竜戦 TSEC 指定局面戦バージョン)](https://lessertanuki.booth.pm/items/5879408)
+  * [CHECKMATES IN TAN TAN たぬき (第 5 回世界将棋 AI 電竜戦 TSEC 指定局面戦バージョン)](https://lessertanuki.booth.pm/items/5879408) (2024-07-02 - 有料 9,800JPY)
   * [お前、 CSA 会員にならねーか？ (tanuki- 第 34 回世界コンピュータ将棋選手権バージョン)](https://lessertanuki.booth.pm/items/5713519) (2024-05-05 - 有料 9,800JPY)
   * [Lí-VENGE (tanuki- 第2回マイナビニュース杯電竜戦ハードウェア統一戦 決勝トーナメントバージョン)](https://lessertanuki.booth.pm/items/5522442) (2024/02/24 - 有料 9,800JPY)
   * [Lí-VENGE (tanuki- 第 4 回世界将棋 AI 電竜戦本戦バージョン)](https://github.com/nodchip/tanuki-/releases/tag/tanuki-dr4) (2023/12/03)
@@ -21,7 +21,7 @@ Please follow license of each softwares and services, and be careful not to caus
   * [ShogiEvalBar](https://www.youtube.com/watch?v=32WBQUs4u-U)
   * [SCWindow](https://www.youtube.com/watch?v=IeAWgFXvy8c)
   * [SuishoBook_DR3](https://www.youtube.com/watch?v=E1vnc3Y0vPY)
-* [しゅうた](https://note.com/shogikumimanu/n/n83893c6f446e)　(2024/7/4)
+* [しゅうた](https://note.com/shogikumimanu/n/n83893c6f446e)　(2024-07-04)
 * BLOSSOM
   * [v00.01](https://twitter.com/senninha_a/status/1654675205464399872)
 * [Kristallweizen](https://github.com/Tama4649/Kristallweizen/)
