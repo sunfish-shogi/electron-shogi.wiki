@@ -1,4 +1,6 @@
-# 一般ユーザー向けの情報 / For General Users
+# ShogiHome の Wiki
+
+## 一般ユーザー向けの情報 / For General Users
 
 - [Webサイト / Web Site](https://sunfish-shogi.github.io/electron-shogi/)
 - [使い方 / Usage](./使い方)
@@ -8,7 +10,7 @@
 - [リンク集 / Links](./Links)
 - [翻訳に協力する / Contribute to translations](./翻訳に協力する)
 
-# 開発者向けの情報 / For Developers
+## 開発者向けの情報 / For Developers
 
 - [README](https://github.com/sunfish-shogi/electron-shogi/blob/main/README.md)
 - [プロジェクトへの関わり方について](./プロジェクトへの関わり方について)
