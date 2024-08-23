@@ -7,8 +7,8 @@ Please follow license of each softwares and services, and be careful not to caus
 # 記事 / Articles
 
 * 将棋 AI 解説記事
-  * [将棋 AI を使った研究環境を作るための Tips](https://note.com/ryosuke_kubo/n/n40f98a434ff4) (ShogiHome 公式)
-  * [やねうら王で検討中に定跡を表示する方法](https://note.com/ryosuke_kubo/n/nf67a2e6c3235) (ShogiHome 公式)
+  * [将棋 AI を使った研究環境を作るための Tips](https://note.com/ryosuke_kubo/n/n40f98a434ff4)
+  * [やねうら王で検討中に定跡を表示する方法](https://note.com/ryosuke_kubo/n/nf67a2e6c3235)
 * 紹介記事
   * [Mac/Linuxでも楽しめる将棋アプリ「ShogiHome」が公開 ～オープンソース、Electron製 | 窓の杜](https://forest.watch.impress.co.jp/docs/news/1600459.html)
 
