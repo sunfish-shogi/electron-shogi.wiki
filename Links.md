@@ -117,7 +117,6 @@ Please follow license of each softwares and services, and be careful not to caus
 
 - 駒 / Pieces
   - [Cherish](https://www.ac-illust.com/main/profile.php?id=23020014)
-  - [keima03/AI-KOMA_for_ShogiGUI](https://github.com/keima03/AI-KOMA_for_ShogiGUI/) （盤の木目画像もあります。）
   - [Zahajki/shogi-piece-images](https://github.com/Zahajki/shogi-piece-images)
   - [shogiGUIスキン_並彫三文駒（駒、盤、駒台、畳）](https://raphanis.booth.pm/items/5599459) (駒・盤・駒台・畳のセットです。）
 - 木目 / Wood Texture
