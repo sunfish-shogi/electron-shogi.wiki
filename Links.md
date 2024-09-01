@@ -86,6 +86,7 @@ Please follow license of each softwares and services, and be careful not to caus
   - [将皇](https://www14.big.or.jp/~ken1/application/sakuhin.html)
   - マイボナ（サイト閉鎖）
     - [Internet Archive](https://web.archive.org/web/20190330074233/http://www.geocities.jp/shogi_depot/)
+  - [ねずみ将棋](http://dev.onionsoft.net/seed/info.ax?id=1023)
 - Smart Phone / Tablet
   - [ShogiDroid](http://shogidroid.siganus.com/)
   - [ぴよ将棋](https://www.studiok-i.net/piyo_shogi/)
