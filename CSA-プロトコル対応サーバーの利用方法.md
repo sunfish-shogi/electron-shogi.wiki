@@ -54,7 +54,7 @@ buoy を設定するには例えば telnet で接続した上で、以下の要�
 ログイン ID `master` やパスワード `pass1` は使用可能なワードなら何でも良いようですが、一度作った設定は同じユーザーでログインしないと削除できないようです。
 また、拡張モードを指定する `x1` を付けなくても動くようです。
 
-上記の例では telnet を使用していますが、 ShogiHome の[管理モードログイン](https://github.com/sunfish-shogi/electron-shogi/pull/723)でも任意のコマンドを実行できます。
+上記の例では telnet を使用していますが、 ShogiHome の[管理モードログイン](https://github.com/sunfish-shogi/shogihome/pull/723)でも任意のコマンドを実行できます。
 
 ## 特殊なゲーム名
 

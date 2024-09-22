@@ -62,7 +62,7 @@ Please follow license of each softwares and services, and be careful not to caus
 
 # USI 対応 GUI / GUI Apps for USI
 
-- [ShogiHome](https://github.com/sunfish-shogi/electron-shogi)
+- [ShogiHome](https://github.com/sunfish-shogi/shogihome)
 - [将棋所](http://shogidokoro.starfree.jp/)
 - [ShogiGUI](http://shogigui.siganus.com/)
 - [WhaleWatcher](http://garnet-alice.net/programs/whalewatcher/)

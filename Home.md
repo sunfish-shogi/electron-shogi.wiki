@@ -1,6 +1,6 @@
 # 一般ユーザー向けの情報 / For General Users
 
-- [Webサイト / Web Site](https://sunfish-shogi.github.io/electron-shogi/)
+- [Webサイト / Web Site](https://sunfish-shogi.github.io/shogihome/)
 - [使い方 / Usage](./使い方)
 - [インストール時に出るセキュリティの警告について](./インストール時に出るセキュリティの警告について)
 - [バージョンの選び方](./バージョンの選び方)
@@ -11,7 +11,7 @@
 
 # 開発者向けの情報 / For Developers
 
-- [README](https://github.com/sunfish-shogi/electron-shogi/blob/main/README.md)
+- [README](https://github.com/sunfish-shogi/shogihome/blob/main/README.md)
 - [プロジェクトへの関わり方について](./プロジェクトへの関わり方について)
 - [技術スタック / Technology Stack](./技術スタック)
 - [設計 / Architecture](./設計)
@@ -20,7 +20,7 @@
 - [規格 / Standards](./規格)
 - [CSAプロトコル対応サーバーの利用方法](./CSA-プロトコル対応サーバーの利用方法)
 - トラブルシューティング / Trouble Shooting
-  - [ログの設定手順 / Setup Logs](https://github.com/sunfish-shogi/electron-shogi/wiki/開発者向け機能の使い方#ログ)
+  - [ログの設定手順 / Setup Logs](https://github.com/sunfish-shogi/shogihome/wiki/開発者向け機能の使い方#ログ)
   - [シェルスクリプトやインタプリタ型言語でエンジンを実行したい方へ / Setup Engins with Shell Script or Interpreter](./シェルスクリプトやインタプリタ型言語でエンジンを実行したい方へ)
   - 一般ユーザー向けの [トラブルシューティング](./トラブルシューティング) も参考に
 
