@@ -101,6 +101,7 @@ Please follow license of each softwares and services, and be careful not to caus
   - [ぴよ将棋w](https://www.studiok-i.net/ps/)
   - [きのあ将棋](https://syougi.qinoa.com/ja/)
   - [将皇](https://ken1shogi.sakura.ne.jp/shogiwebgl/)
+  - [こまお](http://usapyon.game.coocan.jp/komao/)
   - [Shogi Playground](https://play.mogproject.com/)
   - [将棋丸](https://shogimaru.github.io/shogimaru/)
   - [KENTO](https://www.kento-shogi.com/)
